@@ -1,0 +1,5 @@
+# CODESYS-projects
+
+Проекты на CODESYS
+
+CODESYS V3.5 SP17 Patch3/CODESYS 3.5.17.30
